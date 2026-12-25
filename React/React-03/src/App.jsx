@@ -1,11 +1,15 @@
 import React from "react";
-import Contact from "./Contact";
+import Contact from "./components/Contact";
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import Footer from "./components/Footer";
 
 const App = () => {
   return (
     <div>
-      <h1>Hey, I am App</h1>
-      <Contact />
+      <Navbar />
+      <Hero />
+      <Footer />
     </div>
   );
 };
